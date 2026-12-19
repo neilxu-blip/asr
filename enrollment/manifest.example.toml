@@ -1,0 +1,19 @@
+# Paths are relative to this manifest. Use different recordings for evaluation.
+
+[[samples]]
+host = "Host A"
+clip = "incoming/host-a.wav"
+# Use the original recording here when the clip was cut from another file.
+source_episode = "../episodes/enrollment-episode-01.mp3"
+
+[[samples]]
+host = "Host B"
+episode = "../episodes/enrollment-episode-02.mp3"
+start = "00:08:14.500"
+end = "00:08:39.000"
+
+[[samples]]
+host = "Host C"
+clip = "incoming/host-c.wav"
+# Use this only when this is a dedicated recording, with no parent episode.
+standalone = true
