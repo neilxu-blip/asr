@@ -2,6 +2,8 @@
 
 For the ten-minute multi-tool speaker comparison, see [the comparison runner and TypeWhisper manual procedure](COMPARISON.md).
 
+For host enrollment, UNKNOWN handling, identity-model comparison and held-out audits, see [speaker identification](IDENTIFICATION.md).
+
 Run English Qwen3-ASR 1.7B on Apple Silicon with `mlx-qwen3-asr`, word timestamps from Qwen3-ForcedAligner, and the package’s pyannote Community-1 diarization helpers. MLX uses Metal. Diarization defaults to Apple GPU neural inference through MPS. Use `--diarization-device cpu` for CPU diarization. Community-1 also performs preprocessing and clustering on CPU. Model weights come from Hugging Face and all audio processing happens locally.
 
 ## Setup
